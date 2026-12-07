@@ -1,7 +1,7 @@
 # i3wm-dotfiles
 for install my dotfiles and stuff type this in your terminal
  ```bash
-git clone https://github.com/auxmeet/i3wm-dotfiles.git
+git clone https://github.com/xfcruger/i3wm-dotfiles.git
 cd i3wm-dotfiles
 chmod +x onestep.sh
 chmod +x twostep.sh
@@ -9,8 +9,8 @@ sudo ./onestep.sh
 ./twostep.sh
 ```
 
-## !! Use only [CachyOS](https://cachyos.org/download/) or other Arch-based !!
-## Also thanks fot support @iromenero
+## !! Use [CachyOS](https://cachyos.org/download/) or other Arch-based !!
+## Also thanks fot support @litebiter
 
 # How to use Fastfetch
 `fastfetch --config ~/.config/fastfetch/fastfetch.jsonc`
