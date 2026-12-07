@@ -1,105 +1,107 @@
 # i3wm-dotfiles
-for install my dotfiles and stuff type this in your terminal
- ```bash
-git clone https://github.com/xfcruger/i3wm-dotfiles.git
+
+## Installation
+
+To install these dotfiles and required packages, run the following commands in your terminal:
+
+```bash
+git clone https://github.com
 cd i3wm-dotfiles
-chmod +x onestep.sh
-chmod +x twostep.sh
+chmod +x onestep.sh twostep.sh
 sudo ./onestep.sh
 ./twostep.sh
 ```
 
-## !! Use [CachyOS](https://cachyos.org/download/) or other Arch-based !!
-## Also thanks fot support @litebiter
+> **Note:** Intended for [CachyOS](https://cachyos.org) or other Arch-based distributions.
+> 
+> Special thanks to **@litebiter** for support.
 
-# How to use Fastfetch
-`fastfetch --config ~/.config/fastfetch/fastfetch.jsonc`
+---
+
+# Usage
+
+## Fastfetch
+To launch Fastfetch with the custom configuration, run:
+```bash
+fastfetch --config ~/.config/fastfetch/fastfetch.jsonc
+```
+
+---
 
 # Keybinds
+
 ## System & Media
-- `Super + C`: Reload the i3.
-- `Super + R`: Restart i3.
-- `Super + P`: Exit i3.
-- `XF86AudioRaiseVolume` or `FN + F3`: Increases the volume by 5%.
-- `XF86AudioLowerVolume` or `FN + F2`: Decreases the volume by 5%.
-- `XF86AudioMute` or `FN + F4`: Mutes or unmutes the default audio device.
+- `Super + C` — Reload `i3` configuration
+- `Super + R` — Restart `i3`
+- `Super + P` — Exit the `i3` session
+- `XF86AudioRaiseVolume` or `Fn + F3` — Increase volume by 5%
+- `XF86AudioLowerVolume` or `Fn + F2` — Decrease volume by 5%
+- `XF86AudioMute` or `Fn + F4` — Mute/unmute default audio device
 
 ## Window & Application Management
-- `Super + Return` or `Super + (Enter)`: Open Kitty terminal emulator.
-- `Super + D`: Open Rofi application launcher menu.
-- `Super + T`: Open Thunar (XFCE) file manager.
-- `Super + H`: Open Helium web browser.
-- `Alt + Tab`: Switch between windows.
+- `Super + Return` (or `Enter`) — Open Kitty (terminal)
+- `Super + D` — Open Rofi (application launcher)
+- `Super + T` — Open Thunar (file manager)
+- `Super + H` — Open Helium (browser)
+- `Alt + Tab` — Switch between windows
 
 ## Screenshots
-- `Super + Shift + D`: Takes a screenshot of the entire screen, copies it to the clipboard, and deletes the temporary file.
-- `Super + Shift + S`: Allows you to select an area or window to screenshot a region, copies it to the clipboard, and deletes the temporary file.
+- `Super + Shift + D` — Capture full screen and copy to clipboard
+- `Super + Shift + S` — Select an area or window to capture and copy to clipboard
 
 ## Focus & Navigation
-- `Super + Left, Down, Up, Right`: Changes window focus to the neighboring window in that direction.
-- `Super + Shift + Left, Down, Up, Right`: Swaps the position of the focused window with the window in that direction.
-- `Super + 1-9, 0`: Switches to the selected workspace (1 to 10).
-- `Super + Shift + 1-9, 0`: Sends the focused window to the selected
+- `Super + {Left, Down, Up, Right}` — Move focus to the neighboring window
+- `Super + Shift + {Left, Down, Up, Right}` — Swap focused window with the neighboring window
+- `Super + {1-9, 0}` — Switch to workspace (1–10)
+- `Super + Shift + {1-9, 0}` — Send focused window to workspace (1–10)
 
 ## Layout & Tiling Controls
-- `Super + H`: Split horizontally (forces the next opened window to appear to the right).
-- `Super + V`: Split vertically (forces the next opened window to appear below).
-- `Super + F`: Toggle fullscreen mode for the active window.
-- `Super + S`: Stacking layout (stacks windows vertically; only active window title is fully visible).
-- `Super + W`: Tabbed layout (arranges windows like browser tabs at the top).
-- `Super + L`: Toggle split (switches the current container layout direction).
-- `Super + Shift + Space`: Toggle floating (switches the focused window between tiled and floating mode).
-- `Super + Space`: Toggle focus mode (switches focus control between the tiling layer and floating layer).
+- `Super + H` — Split horizontally
+- `Super + V` — Split vertically
+- `Super + F` — Toggle fullscreen mode
+- `Super + S` — Switch to stacking layout
+- `Super + W` — Switch to tabbed layout
+- `Super + L` — Toggle split direction
+- `Super + Shift + Space` — Toggle floating mode
+- `Super + Space` — Switch focus between tiling and floating layers
 
 ## Window Resizing Mode
-### Pressing `Super + Z` enters a dedicated Resize Mode. While in this mode, standard keybinds are locked, and the arrow keys behave as follows:
-- `Right`: Shrink width of the window.
-- `Left`:  Grow width of the window.
-- `Up`: Grow height of the window.
-- `Down`: Shrink height of the window.
-- `Return` or `Escape`: Exit resize mode and return to standard controls.
+Press `Super + Z` to enter **Resize Mode** (use `Return` or `Escape` to exit):
+- `Right` — Shrink width
+- `Left` — Grow width
+- `Up` — Grow height
+- `Down` — Shrink height
 
-# Packages list 
-## Installed with pacman:
-- i3-wm - X11 Window Manager.
+---
 
-- rofi - Application launcher.
+# Packages List
 
-- udiskie - Auto mount disks or USB Sticks.
+## Installed via `pacman`:
+- **i3-wm** — X11 window manager
+- **rofi** — Application launcher
+- **udiskie** — Automounter for removable media
+- **udisks2** — Disk management service
+- **polybar** — Customizable status bar
+- **dunst** — Notification daemon
+- **kitty** — Fast, GPU-accelerated terminal emulator
+- **maim** — Command-line screenshot utility
+- **feh** — Lightweight image viewer and wallpaper setter
+- **xclip** — Command-line clipboard utility
+- **fastfetch** — System information tool
+- **xorg-xsetroot** — Utility to customize the X11 root window and cursor
+- **xorg-xrandr** — Utility to manage screen resolutions and refresh rates
+- **xorg-xinit** — Tool to manually start the Xorg display server
+- **xorg-server** — Xorg display server
+- **base-devel** — Basic tools for building Arch Linux packages
+- **ly** — Lightweight TUI display manager
 
-- udisks2 - Background service to manage storage devices.
+## Installed via `git`:
+- **paru** — Feature-packed AUR helper and pacman wrapper
 
-- polybar - Customizable bar.
+## Installed via `paru`:
+- **picom-ftlabs-git** — Picom fork with window animations
 
-- dunst - Notification daemon.
+---
 
-- kitty - Fast GPU Terminal.
-
-- maim - Command-Line utility used to capture screenshots.
-
-- feh - Fast lightweight image viewer and wallpaper.
-
-- xclip - Command-line tool that makes copy your screenshot.
-
-- fastfetch - Command-Line Utility that Displays Hardware Information.
-
-- xorg-xsetroot - Command-Line tool used to customize cursor on an X11 Display Server.
-
-- xorg-xrandr - Command-Line utility for X Window System lets you change screen resolutions and refresh rates.
-
-- xorg-xinit - Program used to manually start Xorg Display Server.
-
-- xorg-server - Display server to manage the Graphical User Interface.
-
-- base-devel - Package group used for compiling and building software.
-  
-- ly - Lightweight command-line Display Manager.
-
-## Installed from git:
-- paru - A Feature-Packed Helper and Wrapper for Pacman.
-
-## Installed with paru:
-- picom-ftlabs-git - A Fork of Picom that support animations. 
-
-# Wallpaper
-![wall.jpg](wall.jpg)
+# Wallpaper Preview
+![Wallpaper](wall.jpg)
